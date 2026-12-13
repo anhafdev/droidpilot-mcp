@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-label="DroidPilot - give your AI agent an Android phone">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A0E1A"/>
+      <stop offset="1" stop-color="#121829"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#1F2740" stroke-width="1" opacity="0.6"/>
+    </pattern>
+    <clipPath id="typing">
+      <rect x="60" y="244" width="0" height="30">
+        <animate attributeName="width" from="0" to="330" dur="2.6s" begin="0.4s" fill="freeze"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <rect width="1280" height="300" fill="url(#bg)"/>
+  <rect width="1280" height="300" fill="url(#grid)"/>
+  <rect x="0" y="296" width="1280" height="4" fill="#2F6BFF"/>
+
+  <circle cx="68" cy="52" r="5" fill="#E5383B">
+    <animate attributeName="opacity" values="1;0.2;1" dur="1.6s" repeatCount="indefinite"/>
+  </circle>
+  <text x="84" y="57" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="14" letter-spacing="3" fill="#8A93A6">OPEN SOURCE  /  APACHE-2.0  /  NON-ROOT</text>
+
+  <text x="60" y="140" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="68" font-weight="800" fill="#E8ECF4">Droid<tspan fill="#5B8CFF">Pilot</tspan></text>
+  <text x="62" y="180" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="22" fill="#8A93A6">Give your AI agent an Android phone.</text>
+  <text x="62" y="214" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="16" fill="#5B8CFF">Windows  /  Linux  /  macOS  /  USB  /  Wi-Fi  /  Emulator</text>
+
+  <g clip-path="url(#typing)">
+    <text x="60" y="266" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="18" fill="#E8ECF4"><tspan fill="#E5383B">$</tspan> droidpilot-mcp --device auto</text>
+  </g>
+  <rect y="250" width="10" height="20" fill="#E5383B">
+    <animate attributeName="x" from="60" to="390" dur="2.6s" begin="0.4s" fill="freeze"/>
+    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+  </rect>
+
+  <line x1="780" y1="150" x2="985" y2="150" stroke="#2F6BFF" stroke-width="2" stroke-dasharray="6 8">
+    <animate attributeName="stroke-dashoffset" from="0" to="-56" dur="2s" repeatCount="indefinite"/>
+  </line>
+  <circle cy="150" r="5" fill="#5B8CFF">
+    <animate attributeName="cx" from="780" to="985" dur="2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <rect x="700" y="132" width="80" height="36" rx="8" fill="#121829" stroke="#2F6BFF" stroke-width="1.5"/>
+  <text x="740" y="156" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="15" font-weight="700" fill="#E8ECF4">MCP</text>
+
+  <rect x="990" y="22" width="130" height="256" rx="24" fill="#121829" stroke="#2F6BFF" stroke-width="3"/>
+  <rect x="1000" y="44" width="110" height="212" rx="12" fill="#0A0E1A"/>
+  <circle cx="1055" cy="34" r="3.5" fill="#1F2740"/>
+  <rect x="1012" y="58" width="60" height="8" rx="4" fill="#1F2740"/>
+  <rect x="1012" y="78" width="86" height="40" rx="8" fill="#1F2740"/>
+  <rect x="1012" y="130" width="40" height="40" rx="8" fill="#1F2740"/>
+  <rect x="1058" y="130" width="40" height="40" rx="8" fill="#1F2740"/>
+  <rect x="1012" y="182" width="86" height="12" rx="6" fill="#1F2740"/>
+  <rect x="1012" y="204" width="64" height="12" rx="6" fill="#1F2740"/>
+  <rect x="1012" y="226" width="86" height="20" rx="10" fill="#2F6BFF" opacity="0.8"/>
+
+  <rect x="1000" y="44" width="110" height="3" fill="#5B8CFF" opacity="0.9">
+    <animate attributeName="y" from="44" to="252" dur="3s" repeatCount="indefinite"/>
+  </rect>
+
+  <circle cx="1078" cy="150" r="4" fill="none" stroke="#E5383B" stroke-width="2">
+    <animate attributeName="r" values="4;24" dur="2.4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.95;0" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1078" cy="150" r="3.5" fill="#E5383B"/>
+</svg>
