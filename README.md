@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="DroidPilot - give your AI agent an Android phone" width="100%">
+<img src="assests/header.svg" alt="DroidPilot - give your AI agent an Android phone" width="100%">
 
 <br>
 
