@@ -1,0 +1,67 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "droidpilot-mcp"
+version = "0.0.1"
+description = "Non-root MCP server that lets AI agents see and control real Android phones and emulators over ADB"
+readme = { text = "Non-root Android control over ADB for AI agents.", content-type = "text/markdown" }
+requires-python = ">=3.10"
+license = "Apache-2.0"
+authors = [{ name = "F. ANHAF DEV", email = "founder@anhaf.dev" }]
+keywords = ["android", "adb", "mcp", "agents", "automation", "testing"]
+classifiers = [
+    "Development Status :: 2 - Pre-Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Operating System :: MacOS",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Testing",
+]
+dependencies = [
+    "mcp",
+    "Pillow",
+    "platformdirs",
+    "tomli; python_version < '3.11'",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "pytest-asyncio",
+    "ruff",
+]
+
+[project.urls]
+Homepage = "https://anhaf.dev"
+Repository = "https://github.com/anhafdev/droidpilot-mcp"
+Issues = "https://github.com/anhafdev/droidpilot-mcp/issues"
+
+[project.scripts]
+droidpilot-mcp = "droidpilot.cli:serve_command"
+droidpilot = "droidpilot.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/droidpilot"]
+
+[tool.ruff]
+line-length = 100
+src = ["src"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "S", "ASYNC"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S101"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
+addopts = '-m "not device"'
+markers = ["device: tests that need a real Android device or emulator"]
